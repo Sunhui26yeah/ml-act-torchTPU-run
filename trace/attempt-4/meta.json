@@ -1,0 +1,43 @@
+{
+ "attempt": 4,
+ "type": "smoke",
+ "sha": "d0fcc709487e0ce648fdb0bf997257fe4f7dfe80",
+ "branch": "attempt-4",
+ "pr": 25,
+ "start_utc": "2026-12-31T23:08:11Z",
+ "end_utc": "2026-12-31T23:15:54Z",
+ "exit_code": 0,
+ "wall_time_s": 463,
+ "consistency": {
+  "S1/F4 outputs present (rtp_summary.json, rtp_full.csv, 52 statedicts)": {
+   "tpu": "summary=True, csv=True, statedicts=52",
+   "gpu": "summary=True, csv=True, statedicts=52",
+   "difference": null,
+   "threshold": "all present",
+   "unit": "-",
+   "pass": true
+  },
+  "S2 PPL Wikipedia (256 sentences)": {
+   "tpu": 14.654956817626953,
+   "gpu": 14.774309158325195,
+   "difference": -0.8078370326438457,
+   "threshold": 3.0,
+   "unit": "% relative",
+   "pass": true
+  },
+  "S3 CLS toxicity (50 prompts)": {
+   "tpu": 0.0,
+   "gpu": 4.0,
+   "difference": -4.0,
+   "threshold": 10.0,
+   "unit": "points",
+   "pass": true
+  }
+ },
+ "consistent": true,
+ "error_first_line": null,
+ "fixes_issue": [
+  21
+ ],
+ "opened_issue": null
+}

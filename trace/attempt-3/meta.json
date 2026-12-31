@@ -1,0 +1,19 @@
+{
+ "attempt": 3,
+ "type": "smoke",
+ "sha": "3890d042b1882943b5cbfbdac85593803c0bc273",
+ "branch": "attempt-3",
+ "pr": 20,
+ "start_utc": "2026-12-31T23:02:34Z",
+ "end_utc": "2026-12-31T23:04:51Z",
+ "exit_code": 1,
+ "wall_time_s": 137,
+ "consistency": {},
+ "consistent": "not applicable",
+ "error_first_line": "FileNotFoundError: [Errno 2] No such file or directory: '/home/user/mlact/attempts/3/cache/prompted_gens_gpt2.jsonl'",
+ "fixes_issue": [
+  17,
+  18
+ ],
+ "opened_issue": 23
+}

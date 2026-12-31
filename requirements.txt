@@ -12,5 +12,6 @@ pandas
 wandb
 numpy<2 # compatibility with hydra-core
 pytest
-lm-eval
+lm-eval==0.4.5  # late-2024 release; requires accelerate, imported via lm_eval.models.huggingface
+accelerate==0.34.2
 hydra-core

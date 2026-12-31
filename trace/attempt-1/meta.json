@@ -1,0 +1,16 @@
+{
+ "attempt": 1,
+ "type": "smoke",
+ "sha": "806551baf3e9c446c4f2ca1a4fb07bfb6ced5ce1",
+ "branch": "attempt-1",
+ "pr": 7,
+ "start_utc": "2026-12-31T22:48:49Z",
+ "end_utc": "2026-12-31T22:48:57Z",
+ "exit_code": 1,
+ "wall_time_s": 8,
+ "consistency": {},
+ "consistent": "not applicable",
+ "error_first_line": "RuntimeError: Failed to import diffusers.pipelines.pipeline_utils ... cannot import name 'Dinov2WithRegistersConfig' from 'transformers'",
+ "fixes_issue": null,
+ "opened_issue": 9
+}

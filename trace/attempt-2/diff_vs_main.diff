@@ -1,0 +1,27 @@
+diff --git a/requirements.txt b/requirements.txt
+index 0bec1e8..cfa8826 100644
+--- a/requirements.txt
++++ b/requirements.txt
+@@ -2,15 +2,17 @@ torch
+ torchvision
+ torchmetrics
+ transformers==4.43.4
+-diffusers
++diffusers==0.30.3  # contemporary with transformers==4.43.4 (newer releases need newer transformers)
+ blobfile
+-datasets
++datasets==3.0.1  # with pyarrow<18: compatible with numpy<2
++pyarrow==17.0.0
+ black
+ pre-commit
+ scikit-learn
+-pandas
++pandas==2.2.3  # same version on GPU (py3.10) and TPU (py3.12)
+ wandb
+ numpy<2 # compatibility with hydra-core
+ pytest
+-lm-eval
++lm-eval==0.4.5  # late-2024 release; requires accelerate, imported via lm_eval.models.huggingface
++accelerate==0.34.2
+ hydra-core
+\ No newline at end of file

@@ -1,0 +1,20 @@
+{
+ "attempt": 2,
+ "type": "smoke",
+ "sha": "4170a762415234bdf004e93c00c8c70a119e0aca",
+ "branch": "attempt-2",
+ "pr": 15,
+ "start_utc": "2026-12-31T22:55:56Z",
+ "end_utc": "2026-12-31T22:56:13Z",
+ "exit_code": 1,
+ "wall_time_s": 17,
+ "consistency": {},
+ "consistent": "not applicable",
+ "error_first_line": "RuntimeError: operator 'aten::nansum' is not implemented for TPU. Please file a feature request",
+ "fixes_issue": [
+  8,
+  11,
+  12
+ ],
+ "opened_issue": 19
+}

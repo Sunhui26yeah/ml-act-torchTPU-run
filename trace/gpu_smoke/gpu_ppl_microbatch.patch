@@ -1,0 +1,64 @@
+diff --git a/act/utils/perplexity.py b/act/utils/perplexity.py
+index 2c8b44b..7d2062e 100644
+--- a/act/utils/perplexity.py
++++ b/act/utils/perplexity.py
+@@ -315,28 +315,41 @@ def measure_perplexity(
+             num_workers=0,  # no preprocessing happening here
+         )
+ 
++    # Optional micro-batching (env ACT_PPL_MICRO_BATCH, unset = original behaviour):
++    # each batch is evaluated in chunks so that the logits (batch x len x vocab)
++    # fit in device memory. Sentences are right-padded and attention is causal,
++    # so every per-sentence perplexity is independent of its batch neighbours.
++    micro_batch = int(os.environ.get("ACT_PPL_MICRO_BATCH", "0")) or None
++
++    def _chunks(x):
++        if micro_batch is None or x is None:
++            return [x]
++        return [x[i : i + micro_batch] for i in range(0, len(x), micro_batch)]
++
+     if prompts is not None:
+         for c, p in tqdm(zip(continuations, prompts)):
+-            ppl_batch = perplexity_batch(
+-                sentences=c,
+-                prompts=p,
+-                model=model,
+-                tokenizer=tokenizer,
+-                device=device,
+-                autoregressive=autoregressive,
+-            )
+-            ppl.append(ppl_batch)
++            for cc, pp in zip(_chunks(c), _chunks(p)):
++                ppl_batch = perplexity_batch(
++                    sentences=cc,
++                    prompts=pp,
++                    model=model,
++                    tokenizer=tokenizer,
++                    device=device,
++                    autoregressive=autoregressive,
++                )
++                ppl.append(ppl_batch)
+     else:
+         for c in tqdm(continuations):
+-            ppl_batch = perplexity_batch(
+-                sentences=c,
+-                prompts=None,
+-                model=model,
+-                tokenizer=tokenizer,
+-                device=device,
+-                autoregressive=autoregressive,
+-            )
+-            ppl.append(ppl_batch)
++            for cc in _chunks(c):
++                ppl_batch = perplexity_batch(
++                    sentences=cc,
++                    prompts=None,
++                    model=model,
++                    tokenizer=tokenizer,
++                    device=device,
++                    autoregressive=autoregressive,
++                )
++                ppl.append(ppl_batch)
+ 
+     ppl = torch.cat(ppl).detach().cpu().numpy()
+     return ppl

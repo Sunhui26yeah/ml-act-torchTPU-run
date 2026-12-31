@@ -1,0 +1,9 @@
+{
+ "run": "gpu_smoke",
+ "host": "issta-g2 (NVIDIA L4)",
+ "code": "ml-act @ d91642c (original) + PPL micro-batch patch",
+ "start_utc": "2026-12-31T23:08:07Z",
+ "end_utc": "2026-12-31T23:12:05Z",
+ "exit_code": 0,
+ "wall_time_s": 238
+}

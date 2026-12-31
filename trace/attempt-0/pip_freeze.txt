@@ -1,0 +1,1 @@
+(the attempt-0 venv was replaced by the fixed setup; it contained torch==2.16.0+cpu, torch_tpu==0.3.0, libtpu==0.0.55 and no requirements.txt packages, see run.log)

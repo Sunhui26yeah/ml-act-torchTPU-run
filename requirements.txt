@@ -2,7 +2,7 @@ torch
 torchvision
 torchmetrics
 transformers==4.43.4
-diffusers
+diffusers==0.30.3  # contemporary with transformers==4.43.4 (newer releases need newer transformers)
 blobfile
 datasets
 black

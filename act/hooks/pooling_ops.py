@@ -46,6 +46,22 @@ def nanmin(tensor, dim=None, keepdim=False):
     return output
 
 
+def nanmean(tensor, dim=None, keepdim=False):
+    """
+    Mean of the non-NaN elements along `dim` (same result as torch.nanmean).
+
+    torch.nanmean dispatches to aten::nansum, which TorchTPU does not implement,
+    so the masked sum and count are computed explicitly (accumulated in float32,
+    returned in the input dtype, as torch.nanmean does).
+    """
+    valid = ~torch.isnan(tensor)
+    total = torch.where(valid, tensor, torch.zeros_like(tensor)).float().sum(
+        dim=dim, keepdim=keepdim
+    )
+    count = valid.sum(dim=dim, keepdim=keepdim)
+    return (total / count).to(tensor.dtype)
+
+
 class TorchPoolingOP(torch.nn.Module):
     """
     A module that applies a pooling operation on input tensor along given dimension.
@@ -64,7 +80,7 @@ class TorchPoolingOP(torch.nn.Module):
     TORCH_POOLING_FUNCTIONS = {
         "min": nanmin,
         "max": nanmax,
-        "mean": torch.nanmean,
+        "mean": nanmean,
         "median": torch.nanmedian,
         "last": partial(torch.select, index=-1),  # equivalent to array[-1]
         "all": lambda x, *args, **kwargs: x,

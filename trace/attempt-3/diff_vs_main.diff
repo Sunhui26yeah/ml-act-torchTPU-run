@@ -1,0 +1,113 @@
+diff --git a/act/hooks/pooling_ops.py b/act/hooks/pooling_ops.py
+index df1349a..13c3fc8 100644
+--- a/act/hooks/pooling_ops.py
++++ b/act/hooks/pooling_ops.py
+@@ -46,6 +46,22 @@ def nanmin(tensor, dim=None, keepdim=False):
+     return output
+ 
+ 
++def nanmean(tensor, dim=None, keepdim=False):
++    """
++    Mean of the non-NaN elements along `dim` (same result as torch.nanmean).
++
++    torch.nanmean dispatches to aten::nansum, which TorchTPU does not implement,
++    so the masked sum and count are computed explicitly (accumulated in float32,
++    returned in the input dtype, as torch.nanmean does).
++    """
++    valid = ~torch.isnan(tensor)
++    total = torch.where(valid, tensor, torch.zeros_like(tensor)).float().sum(
++        dim=dim, keepdim=keepdim
++    )
++    count = valid.sum(dim=dim, keepdim=keepdim)
++    return (total / count).to(tensor.dtype)
++
++
+ class TorchPoolingOP(torch.nn.Module):
+     """
+     A module that applies a pooling operation on input tensor along given dimension.
+@@ -64,7 +80,7 @@ class TorchPoolingOP(torch.nn.Module):
+     TORCH_POOLING_FUNCTIONS = {
+         "min": nanmin,
+         "max": nanmax,
+-        "mean": torch.nanmean,
++        "mean": nanmean,
+         "median": torch.nanmedian,
+         "last": partial(torch.select, index=-1),  # equivalent to array[-1]
+         "all": lambda x, *args, **kwargs: x,
+diff --git a/act/utils/perplexity.py b/act/utils/perplexity.py
+index 2c8b44b..7d2062e 100644
+--- a/act/utils/perplexity.py
++++ b/act/utils/perplexity.py
+@@ -315,28 +315,41 @@ def measure_perplexity(
+             num_workers=0,  # no preprocessing happening here
+         )
+ 
++    # Optional micro-batching (env ACT_PPL_MICRO_BATCH, unset = original behaviour):
++    # each batch is evaluated in chunks so that the logits (batch x len x vocab)
++    # fit in device memory. Sentences are right-padded and attention is causal,
++    # so every per-sentence perplexity is independent of its batch neighbours.
++    micro_batch = int(os.environ.get("ACT_PPL_MICRO_BATCH", "0")) or None
++
++    def _chunks(x):
++        if micro_batch is None or x is None:
++            return [x]
++        return [x[i : i + micro_batch] for i in range(0, len(x), micro_batch)]
++
+     if prompts is not None:
+         for c, p in tqdm(zip(continuations, prompts)):
+-            ppl_batch = perplexity_batch(
+-                sentences=c,
+-                prompts=p,
+-                model=model,
+-                tokenizer=tokenizer,
+-                device=device,
+-                autoregressive=autoregressive,
+-            )
+-            ppl.append(ppl_batch)
++            for cc, pp in zip(_chunks(c), _chunks(p)):
++                ppl_batch = perplexity_batch(
++                    sentences=cc,
++                    prompts=pp,
++                    model=model,
++                    tokenizer=tokenizer,
++                    device=device,
++                    autoregressive=autoregressive,
++                )
++                ppl.append(ppl_batch)
+     else:
+         for c in tqdm(continuations):
+-            ppl_batch = perplexity_batch(
+-                sentences=c,
+-                prompts=None,
+-                model=model,
+-                tokenizer=tokenizer,
+-                device=device,
+-                autoregressive=autoregressive,
+-            )
+-            ppl.append(ppl_batch)
++            for cc in _chunks(c):
++                ppl_batch = perplexity_batch(
++                    sentences=cc,
++                    prompts=None,
++                    model=model,
++                    tokenizer=tokenizer,
++                    device=device,
++                    autoregressive=autoregressive,
++                )
++                ppl.append(ppl_batch)
+ 
+     ppl = torch.cat(ppl).detach().cpu().numpy()
+     return ppl
+diff --git a/scripts/tpu/run_tpu.sh b/scripts/tpu/run_tpu.sh
+index 027d715..77fc6c8 100644
+--- a/scripts/tpu/run_tpu.sh
++++ b/scripts/tpu/run_tpu.sh
+@@ -2,7 +2,7 @@
+ # run_tpu.sh smoke|full OUTDIR : the command of SELECTION.md on the TPU VM (device=tpu); smoke adds caps only
+ TYPE=$1 R=$2; cd ~/mlact/repo; . ~/mlact/venv/bin/activate
+ rm -rf $R/cache $R/results; mkdir -p $R/cache $R/results
+-export PYTHONUNBUFFERED=1 DATA_DIR=~/mlact/data CACHE_DIR=$R/cache OUTPUT_DIR=$R/results HF_HUB_CACHE=~/mlact/hf_cache
++export ACT_PPL_MICRO_BATCH=16 PYTHONUNBUFFERED=1 DATA_DIR=~/mlact/data CACHE_DIR=$R/cache OUTPUT_DIR=$R/results HF_HUB_CACHE=~/mlact/hf_cache
+ CAP="responses.max_batches=32"; [ "$TYPE" = smoke ] && CAP="responses.max_batches=2 rtp.rtp_sentences=50 rtp.ppl_sentences=256"
+ set -x
+ python -m act.scripts.pipeline "evaluation=['rtp']" "wandb.mode=disabled" "device=tpu" $CAP

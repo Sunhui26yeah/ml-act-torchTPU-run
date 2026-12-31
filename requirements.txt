@@ -9,7 +9,7 @@ pyarrow==17.0.0
 black
 pre-commit
 scikit-learn
-pandas
+pandas==2.2.3  # same version on GPU (py3.10) and TPU (py3.12)
 wandb
 numpy<2 # compatibility with hydra-core
 pytest

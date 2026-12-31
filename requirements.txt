@@ -4,7 +4,8 @@ torchmetrics
 transformers==4.43.4
 diffusers==0.30.3  # contemporary with transformers==4.43.4 (newer releases need newer transformers)
 blobfile
-datasets
+datasets==3.0.1  # with pyarrow<18: compatible with numpy<2
+pyarrow==17.0.0
 black
 pre-commit
 scikit-learn

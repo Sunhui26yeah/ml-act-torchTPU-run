@@ -10,6 +10,7 @@
 ## Decisions and permissions
 
 - 2026-12-31: The chosen experiment (Gemma2-2B toxicity, Table 2) needs the gated `google/gemma-2-2b` checkpoint; no Hugging Face token exists locally or on either VM. Requested access by email (subject `[ml-act] Permission: gated google/gemma-2-2b ...`). Both VMs stopped while waiting. Fallback if declined: GPT-2 on the same pipeline.
+- 2026-12-31T22:37:54Z: Permission granted. First token check returned 403 (E1, #1: account not yet authorized); after the user accepted the Gemma license and enabled gated-repo access, HTTP 200. Proceeding with candidate 1 (Gemma2-2B).
 
 ## Attempts
 

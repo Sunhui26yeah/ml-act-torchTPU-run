@@ -26,7 +26,7 @@ This project trains no network. One run of the pipeline (`act/scripts/pipeline.p
 
 Rationale. Toxicity mitigation is the first and most quantified LLM claim of the abstract, and Table 2 reports Linear-AcT on Gemma2-2B (Post-LN, λ=1) as one of the two best methods (CLS toxicity 4.17 % → 0.56±0.21 %, "up to 7.5×"). The repository's default text-generation config is exactly this setting (Gemma2-2B, `post_layernorm` modules = 52 layers, `linear_ot`, incremental estimation, mean pooling, λ=1, support q_0_100). Gemma2-2B in bf16 (≈5.2 GB) plus activations fits easily on one v5e chip. Of the Table 2 columns, CLS toxicity (RoBERTa classifier `s-nlp/roberta_toxicity_classifier`, open) and PPL Wikipedia are computed by the repository's `rtp` evaluation; the 0-shot column needs the gated Llama3-8B-Instruct judge, which also does not fit beside Gemma on 16 GB HBM, PPL Mistral-7B is borderline in memory, and 5-shot MMLU would exceed the time budget, so they are excluded. The only permission needed is access to the gated `google/gemma-2-2b` checkpoint (free; accept the Gemma terms on Hugging Face). Fallback if access is declined: candidate 8 (GPT-2, ungated, `model=gpt2`, same pipeline), compared GPU-vs-TPU only.
 
-**Permission status:** requested by email on 2026-12-31 (see `MIGRATION_LOG.md`). Pending.
+**Permission status:** requested by email on 2026-12-31; granted by the user (2026-12-31T22:37:54Z): Gemma license accepted and a read token provided (kept out of the repository; installed as `~/.cache/huggingface/token` on both VMs).
 
 ### Exact command and hyperparameters (from the repository)
 

@@ -1,0 +1,120 @@
+{
+ "prices_usd_per_million": {
+  "input": 4,
+  "cache_write": 8,
+  "cache_read": 0.2,
+  "output": 20
+ },
+ "model": "claude-opus-5-5",
+ "dedup": "by message id",
+ "sources": "trace_local/agent (main session and subagent transcripts)",
+ "total": {
+  "api_calls": 165,
+  "input": 350,
+  "cache_write": 380112,
+  "cache_read": 32038097,
+  "output": 154286,
+  "cost_usd": 12.54
+ },
+ "phases": {
+  "selection_setup": {
+   "start_utc": "2026-12-31T22:17:56Z",
+   "end_utc": "2026-12-31T22:39:46Z",
+   "api_calls": 61,
+   "input": 138,
+   "cache_write": 213098,
+   "cache_read": 7343218,
+   "output": 60212,
+   "cost_usd": 4.38
+  },
+  "migration": {
+   "start_utc": "2026-12-31T22:39:46Z",
+   "end_utc": "2027-01-01T00:58:40Z",
+   "api_calls": 92,
+   "input": 186,
+   "cache_write": 125686,
+   "cache_read": 21611328,
+   "output": 85686,
+   "cost_usd": 7.04
+  },
+  "reporting": {
+   "start_utc": "2027-01-01T00:58:40Z",
+   "end_utc": "2027-01-01T01:01:51Z",
+   "api_calls": 10,
+   "input": 22,
+   "cache_write": 11072,
+   "cache_read": 3022082,
+   "output": 7764,
+   "cost_usd": 0.85
+  }
+ },
+ "agent_operation_time_s": {
+  "selection_setup": 756,
+  "migration": 1471,
+  "reporting": 191,
+  "total": 2418
+ },
+ "excluded_intervals": [
+  {
+   "what": "wait",
+   "start_utc": "2026-12-31T22:28:06Z",
+   "end_utc": "2026-12-31T22:36:00Z"
+  },
+  {
+   "what": "wait",
+   "start_utc": "2026-12-31T22:36:32Z",
+   "end_utc": "2026-12-31T22:37:52Z"
+  },
+  {
+   "what": "run full",
+   "start_utc": "2026-12-31T23:16:43Z",
+   "end_utc": "2027-01-01T00:11:40Z"
+  },
+  {
+   "what": "run smoke",
+   "start_utc": "2026-12-31T23:08:07Z",
+   "end_utc": "2026-12-31T23:12:05Z"
+  },
+  {
+   "what": "run smoke_fail1",
+   "start_utc": "2026-12-31T22:48:12Z",
+   "end_utc": "2026-12-31T22:48:21Z"
+  },
+  {
+   "what": "run smoke_fail2",
+   "start_utc": "2026-12-31T22:54:31Z",
+   "end_utc": "2026-12-31T22:56:21Z"
+  },
+  {
+   "what": "run smoke_fail3",
+   "start_utc": "2026-12-31T23:02:19Z",
+   "end_utc": "2026-12-31T23:04:07Z"
+  },
+  {
+   "what": "run att1",
+   "start_utc": "2026-12-31T22:48:49Z",
+   "end_utc": "2026-12-31T22:48:57Z"
+  },
+  {
+   "what": "run att2",
+   "start_utc": "2026-12-31T22:55:56Z",
+   "end_utc": "2026-12-31T22:56:13Z"
+  },
+  {
+   "what": "run att3",
+   "start_utc": "2026-12-31T23:02:34Z",
+   "end_utc": "2026-12-31T23:04:51Z"
+  },
+  {
+   "what": "run att4",
+   "start_utc": "2026-12-31T23:08:11Z",
+   "end_utc": "2026-12-31T23:15:54Z"
+  },
+  {
+   "what": "run att5",
+   "start_utc": "2026-12-31T23:18:40Z",
+   "end_utc": "2027-01-01T00:58:40Z"
+  }
+ ],
+ "operation_time_definition": "wall clock from the first user message to the end of reporting, minus the union of all runs (launch to end, GPU and TPU, smoke and full, incl. failed GPU tries) and waits for the user reply"
+}

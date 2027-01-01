@@ -1,0 +1,9 @@
+{
+ "run": "gpu_full",
+ "host": "issta-g2 (NVIDIA L4)",
+ "code": "ml-act @ d91642c (original) + PPL micro-batch patch",
+ "start_utc": "2026-12-31T23:16:43Z",
+ "end_utc": "2027-01-01T00:11:40Z",
+ "exit_code": 0,
+ "wall_time_s": 3297
+}

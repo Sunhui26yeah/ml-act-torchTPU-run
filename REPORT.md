@@ -62,8 +62,8 @@ GPU reference deviations (all recorded): same dependency pins, the same memory-o
 |---|---|---|---|---|---|---|---|
 | selection_setup | 61 | 138 | 213,098 | 7,343,218 | 60,212 | $4.38 | 12 min 36 s |
 | migration | 92 | 186 | 125,686 | 21,611,328 | 85,686 | $7.04 | 24 min 31 s |
-| reporting | 10 | 22 | 11,072 | 3,022,082 | 7,764 | $0.85 | 3 min 11 s |
-| total | 165 | 350 | 380,112 | 32,038,097 | 154,286 | $12.54 | 40 min 18 s |
+| reporting | 20 | 42 | 27,246 | 6,188,863 | 20,727 | $1.87 | 5 min 19 s |
+| total | 175 | 370 | 396,286 | 35,204,878 | 167,249 | $13.56 | 42 min 26 s |
 <!-- /USAGE -->
 
 Operation time excludes every run (launch→end) and the waits for the user's reply (Gemma permission).

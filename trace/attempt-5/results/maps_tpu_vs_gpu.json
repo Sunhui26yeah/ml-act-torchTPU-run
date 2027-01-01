@@ -1,0 +1,470 @@
+[
+ {
+  "module": "model.layers.0.post_attention_layernorm",
+  "net.w1_rel_l2": 0.06725333221940476,
+  "net.w1_gpu_mean": 0.8694226443767548,
+  "net.w1_tpu_mean": 0.8828871378726844,
+  "net.b1_rel_l2": 0.18936824462998716,
+  "net.b1_gpu_mean": 0.0022349484196331204,
+  "net.b1_tpu_mean": 0.0009430048132548466
+ },
+ {
+  "module": "model.layers.0.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.12401023134582662,
+  "net.w1_gpu_mean": 0.7738655985902168,
+  "net.w1_tpu_mean": 0.8396230166933188,
+  "net.b1_rel_l2": 0.2714959028491193,
+  "net.b1_gpu_mean": -0.0023732640519382483,
+  "net.b1_tpu_mean": -0.0013860952604747043
+ },
+ {
+  "module": "model.layers.1.post_attention_layernorm",
+  "net.w1_rel_l2": 0.06774843741053446,
+  "net.w1_gpu_mean": 0.967834870951871,
+  "net.w1_tpu_mean": 0.9634690586891439,
+  "net.b1_rel_l2": 0.22916657430544077,
+  "net.b1_gpu_mean": 0.008916803162278263,
+  "net.b1_tpu_mean": 0.006047936323999655
+ },
+ {
+  "module": "model.layers.1.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.09123267459306222,
+  "net.w1_gpu_mean": 0.8328615297925555,
+  "net.w1_tpu_mean": 0.8517983256218334,
+  "net.b1_rel_l2": 0.2972672290716026,
+  "net.b1_gpu_mean": 0.0026126696441776984,
+  "net.b1_tpu_mean": 0.004219721540670839
+ },
+ {
+  "module": "model.layers.2.post_attention_layernorm",
+  "net.w1_rel_l2": 0.08910546285680314,
+  "net.w1_gpu_mean": 0.8349947273834712,
+  "net.w1_tpu_mean": 0.8542523576826271,
+  "net.b1_rel_l2": 0.2177370284030451,
+  "net.b1_gpu_mean": -0.005460285535641497,
+  "net.b1_tpu_mean": -0.004175738609963749
+ },
+ {
+  "module": "model.layers.2.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.10539637638277483,
+  "net.w1_gpu_mean": 0.7846589969315877,
+  "net.w1_tpu_mean": 0.7920600700114543,
+  "net.b1_rel_l2": 0.16627642633499137,
+  "net.b1_gpu_mean": 0.00027356324732687024,
+  "net.b1_tpu_mean": -0.0003296100170394488
+ },
+ {
+  "module": "model.layers.3.post_attention_layernorm",
+  "net.w1_rel_l2": 0.07822603765107998,
+  "net.w1_gpu_mean": 0.8575096036333384,
+  "net.w1_tpu_mean": 0.8580988874245021,
+  "net.b1_rel_l2": 0.1407697863191952,
+  "net.b1_gpu_mean": 0.0008741561211559704,
+  "net.b1_tpu_mean": 0.0006371527618840547
+ },
+ {
+  "module": "model.layers.3.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.11162040196938224,
+  "net.w1_gpu_mean": 0.772508546593599,
+  "net.w1_tpu_mean": 0.7542030223283089,
+  "net.b1_rel_l2": 0.2960348994253563,
+  "net.b1_gpu_mean": 0.00021489139353844975,
+  "net.b1_tpu_mean": -0.00024156910702938857
+ },
+ {
+  "module": "model.layers.4.post_attention_layernorm",
+  "net.w1_rel_l2": 0.07647768090233625,
+  "net.w1_gpu_mean": 0.858498297036729,
+  "net.w1_tpu_mean": 0.8592007301437358,
+  "net.b1_rel_l2": 0.15269465828265932,
+  "net.b1_gpu_mean": 0.004117899949218579,
+  "net.b1_tpu_mean": 0.004205222896072848
+ },
+ {
+  "module": "model.layers.4.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.08413443703287983,
+  "net.w1_gpu_mean": 0.8343049381186979,
+  "net.w1_tpu_mean": 0.8232750572367675,
+  "net.b1_rel_l2": 0.42451446150994004,
+  "net.b1_gpu_mean": -0.0035626515022286753,
+  "net.b1_tpu_mean": -0.004306410131843247
+ },
+ {
+  "module": "model.layers.5.post_attention_layernorm",
+  "net.w1_rel_l2": 0.07354203360567071,
+  "net.w1_gpu_mean": 0.9114359907236778,
+  "net.w1_tpu_mean": 0.9041477956084741,
+  "net.b1_rel_l2": 0.21950399532806286,
+  "net.b1_gpu_mean": -0.004181748947568546,
+  "net.b1_tpu_mean": -0.004287966243846913
+ },
+ {
+  "module": "model.layers.5.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.08086836620984174,
+  "net.w1_gpu_mean": 0.8418356184588952,
+  "net.w1_tpu_mean": 0.86012693375556,
+  "net.b1_rel_l2": 0.25135191017773456,
+  "net.b1_gpu_mean": 0.00041403910954961195,
+  "net.b1_tpu_mean": 0.00047048970251732197
+ },
+ {
+  "module": "model.layers.6.post_attention_layernorm",
+  "net.w1_rel_l2": 0.09624186978365996,
+  "net.w1_gpu_mean": 0.7488202168864923,
+  "net.w1_tpu_mean": 0.7596907526021823,
+  "net.b1_rel_l2": 0.11385878285209367,
+  "net.b1_gpu_mean": 0.0011682065029737663,
+  "net.b1_tpu_mean": 0.0012087367795996012
+ },
+ {
+  "module": "model.layers.6.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.08050819539846349,
+  "net.w1_gpu_mean": 0.8524935025359608,
+  "net.w1_tpu_mean": 0.848828057008278,
+  "net.b1_rel_l2": 0.25368106007592334,
+  "net.b1_gpu_mean": 4.7209875826897336e-05,
+  "net.b1_tpu_mean": -0.0004862945425480171
+ },
+ {
+  "module": "model.layers.7.post_attention_layernorm",
+  "net.w1_rel_l2": 0.0647185592949919,
+  "net.w1_gpu_mean": 0.9696596839672161,
+  "net.w1_tpu_mean": 0.9789124670593689,
+  "net.b1_rel_l2": 0.24539853476734336,
+  "net.b1_gpu_mean": 0.005508707202279892,
+  "net.b1_tpu_mean": 0.004411058095004232
+ },
+ {
+  "module": "model.layers.7.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.06714812310261374,
+  "net.w1_gpu_mean": 0.9585967776365578,
+  "net.w1_tpu_mean": 0.9504465351864282,
+  "net.b1_rel_l2": 0.290879827715056,
+  "net.b1_gpu_mean": -0.003621401040048353,
+  "net.b1_tpu_mean": -0.0027204410440065077
+ },
+ {
+  "module": "model.layers.8.post_attention_layernorm",
+  "net.w1_rel_l2": 0.16060865343887598,
+  "net.w1_gpu_mean": 0.8743777998153948,
+  "net.w1_tpu_mean": 0.9744519701537987,
+  "net.b1_rel_l2": 0.44140592415555807,
+  "net.b1_gpu_mean": 0.005810456107440132,
+  "net.b1_tpu_mean": 0.0063599226774695185
+ },
+ {
+  "module": "model.layers.8.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.06654189109901434,
+  "net.w1_gpu_mean": 0.9523884475800313,
+  "net.w1_tpu_mean": 0.9571145415926973,
+  "net.b1_rel_l2": 0.25418054715140725,
+  "net.b1_gpu_mean": -0.002047261105153828,
+  "net.b1_tpu_mean": -0.0027434469159904515
+ },
+ {
+  "module": "model.layers.9.post_attention_layernorm",
+  "net.w1_rel_l2": 0.06932732691696894,
+  "net.w1_gpu_mean": 1.0661683286695431,
+  "net.w1_tpu_mean": 1.0339773397685752,
+  "net.b1_rel_l2": 0.2213468686250693,
+  "net.b1_gpu_mean": 0.0047091640627251585,
+  "net.b1_tpu_mean": 0.003844252596520745
+ },
+ {
+  "module": "model.layers.9.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.07330739591530774,
+  "net.w1_gpu_mean": 0.9707639881461445,
+  "net.w1_tpu_mean": 0.9913145980228566,
+  "net.b1_rel_l2": 0.31889581569132835,
+  "net.b1_gpu_mean": 0.0006505893685360636,
+  "net.b1_tpu_mean": 0.0006578248367227325
+ },
+ {
+  "module": "model.layers.10.post_attention_layernorm",
+  "net.w1_rel_l2": 0.06800448545285337,
+  "net.w1_gpu_mean": 0.9951868761693023,
+  "net.w1_tpu_mean": 0.9857034536026832,
+  "net.b1_rel_l2": 0.2793055723007363,
+  "net.b1_gpu_mean": 0.0009099518502300915,
+  "net.b1_tpu_mean": 0.0025434802744636422
+ },
+ {
+  "module": "model.layers.10.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.06906780057608922,
+  "net.w1_gpu_mean": 0.9227830038095514,
+  "net.w1_tpu_mean": 0.9104251877094308,
+  "net.b1_rel_l2": 0.252297366138599,
+  "net.b1_gpu_mean": 0.003013880102271117,
+  "net.b1_tpu_mean": 0.0020971954267502545
+ },
+ {
+  "module": "model.layers.11.post_attention_layernorm",
+  "net.w1_rel_l2": 0.07126513431902838,
+  "net.w1_gpu_mean": 1.0204528339414134,
+  "net.w1_tpu_mean": 1.0369587009255257,
+  "net.b1_rel_l2": 0.30429658566177126,
+  "net.b1_gpu_mean": 0.00439753261367315,
+  "net.b1_tpu_mean": 0.0047520287766640796
+ },
+ {
+  "module": "model.layers.11.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.07136421823197671,
+  "net.w1_gpu_mean": 0.9292914163993878,
+  "net.w1_tpu_mean": 0.9412131289848022,
+  "net.b1_rel_l2": 0.47327294800226377,
+  "net.b1_gpu_mean": -0.0022497572335669564,
+  "net.b1_tpu_mean": -0.00252592678568522
+ },
+ {
+  "module": "model.layers.12.post_attention_layernorm",
+  "net.w1_rel_l2": 0.07539199238453986,
+  "net.w1_gpu_mean": 1.000021696013088,
+  "net.w1_tpu_mean": 0.9832955089190768,
+  "net.b1_rel_l2": 0.5034268368010911,
+  "net.b1_gpu_mean": 0.0022169578849980573,
+  "net.b1_tpu_mean": 0.0023745499237593196
+ },
+ {
+  "module": "model.layers.12.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.07096491419590882,
+  "net.w1_gpu_mean": 0.9259346468736314,
+  "net.w1_tpu_mean": 0.9311245628891306,
+  "net.b1_rel_l2": 0.27504932799200316,
+  "net.b1_gpu_mean": -0.0006006299294170563,
+  "net.b1_tpu_mean": -0.0005099165498828976
+ },
+ {
+  "module": "model.layers.13.post_attention_layernorm",
+  "net.w1_rel_l2": 0.07031092400555,
+  "net.w1_gpu_mean": 1.037893852322466,
+  "net.w1_tpu_mean": 1.0203381194991783,
+  "net.b1_rel_l2": 0.3453495867941079,
+  "net.b1_gpu_mean": -0.0017888850315783441,
+  "net.b1_tpu_mean": -0.0011251932157286938
+ },
+ {
+  "module": "model.layers.13.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.06916976682387177,
+  "net.w1_gpu_mean": 0.9397291978562458,
+  "net.w1_tpu_mean": 0.9520141149146689,
+  "net.b1_rel_l2": 0.2907576911056323,
+  "net.b1_gpu_mean": -0.0011162628542441173,
+  "net.b1_tpu_mean": -0.0020769541032217534
+ },
+ {
+  "module": "model.layers.14.post_attention_layernorm",
+  "net.w1_rel_l2": 0.07345741416209337,
+  "net.w1_gpu_mean": 1.043210910141675,
+  "net.w1_tpu_mean": 1.0502206458865355,
+  "net.b1_rel_l2": 0.7082895828831955,
+  "net.b1_gpu_mean": 0.0015250482445420882,
+  "net.b1_tpu_mean": 0.0026240196679157496
+ },
+ {
+  "module": "model.layers.14.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.06989568439821123,
+  "net.w1_gpu_mean": 0.9247649440334903,
+  "net.w1_tpu_mean": 0.9336115989523629,
+  "net.b1_rel_l2": 0.35797202948846707,
+  "net.b1_gpu_mean": -0.001863435899085491,
+  "net.b1_tpu_mean": -0.0018818977940620288
+ },
+ {
+  "module": "model.layers.15.post_attention_layernorm",
+  "net.w1_rel_l2": 0.07290909704038197,
+  "net.w1_gpu_mean": 0.9904555430014929,
+  "net.w1_tpu_mean": 0.9834029639346732,
+  "net.b1_rel_l2": 0.29721139152557174,
+  "net.b1_gpu_mean": 0.00029021994029597583,
+  "net.b1_tpu_mean": -0.0005633292421723329
+ },
+ {
+  "module": "model.layers.15.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.06983053028672345,
+  "net.w1_gpu_mean": 0.9200532646953232,
+  "net.w1_tpu_mean": 0.9331419775521176,
+  "net.b1_rel_l2": 0.3006991706429381,
+  "net.b1_gpu_mean": -0.0028645307526934025,
+  "net.b1_tpu_mean": -0.0018294000129009823
+ },
+ {
+  "module": "model.layers.16.post_attention_layernorm",
+  "net.w1_rel_l2": 0.06824319297089382,
+  "net.w1_gpu_mean": 1.198255532162471,
+  "net.w1_tpu_mean": 1.1776725553079612,
+  "net.b1_rel_l2": 0.27713749634707424,
+  "net.b1_gpu_mean": 0.003677120282039444,
+  "net.b1_tpu_mean": 0.0036841940944580326
+ },
+ {
+  "module": "model.layers.16.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.0648417856010167,
+  "net.w1_gpu_mean": 1.0280582334380597,
+  "net.w1_tpu_mean": 1.0169878682742517,
+  "net.b1_rel_l2": 0.2510674037129736,
+  "net.b1_gpu_mean": 0.004323685693975676,
+  "net.b1_tpu_mean": 0.00344950336622042
+ },
+ {
+  "module": "model.layers.17.post_attention_layernorm",
+  "net.w1_rel_l2": 0.06408940972600084,
+  "net.w1_gpu_mean": 1.0171878745313734,
+  "net.w1_tpu_mean": 1.0134957084535725,
+  "net.b1_rel_l2": 0.3064163681347908,
+  "net.b1_gpu_mean": 0.0044431304391503446,
+  "net.b1_tpu_mean": 0.0029185629886209576
+ },
+ {
+  "module": "model.layers.17.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.06664651361720522,
+  "net.w1_gpu_mean": 0.9836750349754261,
+  "net.w1_tpu_mean": 0.9833259645901207,
+  "net.b1_rel_l2": 0.31454292825678526,
+  "net.b1_gpu_mean": 0.0008060405748315544,
+  "net.b1_tpu_mean": 0.0005393088043711537
+ },
+ {
+  "module": "model.layers.18.post_attention_layernorm",
+  "net.w1_rel_l2": 0.07069067575511358,
+  "net.w1_gpu_mean": 1.034042320240082,
+  "net.w1_tpu_mean": 1.062950673745945,
+  "net.b1_rel_l2": 0.383688805343581,
+  "net.b1_gpu_mean": -0.00048290459210894215,
+  "net.b1_tpu_mean": -0.0010858505398090301
+ },
+ {
+  "module": "model.layers.18.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.07080524177259544,
+  "net.w1_gpu_mean": 0.975742461392656,
+  "net.w1_tpu_mean": 0.9990890480888387,
+  "net.b1_rel_l2": 0.3256979640300257,
+  "net.b1_gpu_mean": -0.00467369840532999,
+  "net.b1_tpu_mean": -0.00036129708071225904
+ },
+ {
+  "module": "model.layers.19.post_attention_layernorm",
+  "net.w1_rel_l2": 0.06266035663563257,
+  "net.w1_gpu_mean": 0.9953556922523098,
+  "net.w1_tpu_mean": 0.9928039711537875,
+  "net.b1_rel_l2": 0.33737405468298165,
+  "net.b1_gpu_mean": -0.001307472556883719,
+  "net.b1_tpu_mean": -0.001979967178058928
+ },
+ {
+  "module": "model.layers.19.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.06875568491505073,
+  "net.w1_gpu_mean": 0.9658991577258954,
+  "net.w1_tpu_mean": 0.9788093609321449,
+  "net.b1_rel_l2": 0.40491793507181395,
+  "net.b1_gpu_mean": -0.0009690696172791983,
+  "net.b1_tpu_mean": -0.0021134017849201805
+ },
+ {
+  "module": "model.layers.20.post_attention_layernorm",
+  "net.w1_rel_l2": 0.07025142021368659,
+  "net.w1_gpu_mean": 0.924363318623768,
+  "net.w1_tpu_mean": 0.9087353052260975,
+  "net.b1_rel_l2": 0.5007906203589055,
+  "net.b1_gpu_mean": 0.0035435291833876034,
+  "net.b1_tpu_mean": 0.001703049941952707
+ },
+ {
+  "module": "model.layers.20.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.0711861453279669,
+  "net.w1_gpu_mean": 0.9470137159805745,
+  "net.w1_tpu_mean": 0.9628437920473516,
+  "net.b1_rel_l2": 0.45207563721929217,
+  "net.b1_gpu_mean": -0.0004378254395507813,
+  "net.b1_tpu_mean": -0.00012438002115939325
+ },
+ {
+  "module": "model.layers.21.post_attention_layernorm",
+  "net.w1_rel_l2": 0.06361088745129698,
+  "net.w1_gpu_mean": 1.0192416693187423,
+  "net.w1_tpu_mean": 1.0195205434898122,
+  "net.b1_rel_l2": 0.3620869127329661,
+  "net.b1_gpu_mean": 0.0014330947902705146,
+  "net.b1_tpu_mean": 0.002887338035932885
+ },
+ {
+  "module": "model.layers.21.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.06811784727980194,
+  "net.w1_gpu_mean": 0.948335683089681,
+  "net.w1_tpu_mean": 0.9435107309319493,
+  "net.b1_rel_l2": 0.34976489735335214,
+  "net.b1_gpu_mean": -0.0051324675685009424,
+  "net.b1_tpu_mean": -0.00265093157123412
+ },
+ {
+  "module": "model.layers.22.post_attention_layernorm",
+  "net.w1_rel_l2": 0.09186360902581851,
+  "net.w1_gpu_mean": 0.9667775431751378,
+  "net.w1_tpu_mean": 1.0146833543613967,
+  "net.b1_rel_l2": 0.427805561223145,
+  "net.b1_gpu_mean": -0.0017415453988067024,
+  "net.b1_tpu_mean": 0.0009345229688461939
+ },
+ {
+  "module": "model.layers.22.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.06919431811521798,
+  "net.w1_gpu_mean": 1.0231597897363827,
+  "net.w1_tpu_mean": 1.0039257164785846,
+  "net.b1_rel_l2": 0.3930926346983911,
+  "net.b1_gpu_mean": -0.013977381902798748,
+  "net.b1_tpu_mean": -0.019244465657747116
+ },
+ {
+  "module": "model.layers.23.post_attention_layernorm",
+  "net.w1_rel_l2": 0.07791355831902978,
+  "net.w1_gpu_mean": 1.0234618770708848,
+  "net.w1_tpu_mean": 1.036216300821656,
+  "net.b1_rel_l2": 0.5517783485041774,
+  "net.b1_gpu_mean": 0.003850087819124326,
+  "net.b1_tpu_mean": -0.0004460544163988642
+ },
+ {
+  "module": "model.layers.23.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.06669368929518726,
+  "net.w1_gpu_mean": 0.9197921071059277,
+  "net.w1_tpu_mean": 0.9177393821042238,
+  "net.b1_rel_l2": 0.19397910009331418,
+  "net.b1_gpu_mean": -0.014598155210813325,
+  "net.b1_tpu_mean": -0.011937669834152429
+ },
+ {
+  "module": "model.layers.24.post_attention_layernorm",
+  "net.w1_rel_l2": 0.07010091161893554,
+  "net.w1_gpu_mean": 0.9848958954551361,
+  "net.w1_tpu_mean": 0.9708665773505345,
+  "net.b1_rel_l2": 0.5948246449388699,
+  "net.b1_gpu_mean": -0.0057354746703658244,
+  "net.b1_tpu_mean": 0.0004196292184148989
+ },
+ {
+  "module": "model.layers.24.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.07761395006030535,
+  "net.w1_gpu_mean": 0.8900649567561535,
+  "net.w1_tpu_mean": 0.8584338583233249,
+  "net.b1_rel_l2": 0.2802361298330424,
+  "net.b1_gpu_mean": -0.0173358615619337,
+  "net.b1_tpu_mean": -0.022780188397121037
+ },
+ {
+  "module": "model.layers.25.post_attention_layernorm",
+  "net.w1_rel_l2": 0.07137772629305984,
+  "net.w1_gpu_mean": 1.015356210364391,
+  "net.w1_tpu_mean": 0.9892416159467151,
+  "net.b1_rel_l2": 0.34584321878860885,
+  "net.b1_gpu_mean": -0.014203662240005441,
+  "net.b1_tpu_mean": -0.011136215647323096
+ },
+ {
+  "module": "model.layers.25.post_feedforward_layernorm",
+  "net.w1_rel_l2": 0.07583079235460578,
+  "net.w1_gpu_mean": 0.8661386128644355,
+  "net.w1_tpu_mean": 0.891802592552267,
+  "net.b1_rel_l2": 0.2584329907335866,
+  "net.b1_gpu_mean": -0.006839178886287477,
+  "net.b1_tpu_mean": -0.003308332481689528
+ }
+]
